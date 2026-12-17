@@ -21,7 +21,7 @@ Configuration, pinned keys and the Electron profile are stored in the Gateway ap
 
 ## License
 
-This repository version is licensed under the MIT License; see [LICENSE](./LICENSE).
+This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
 
 Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
 <<<END_EXTERNAL_UNTRUSTED_CONTENT id="408d12da5cbd9cd0">>>
