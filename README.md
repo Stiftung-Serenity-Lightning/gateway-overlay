@@ -19,6 +19,10 @@ The first SSH connection displays the server's SHA-256 host-key fingerprint. Ind
 
 Configuration, pinned keys and the Electron profile are stored in the Gateway app's own user-data directory. Gateway pairing and authentication happen in the Control UI. This app does not provide ClawClip Core functions.
 
+## Copilot issue dispatch
+
+Maintainers can inspect the repository's Actions tab to check the status of Copilot issue dispatch workflow runs.
+
 ## License
 
 This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
